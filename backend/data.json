@@ -1,0 +1,91 @@
+{
+  "hosts": [
+    {
+      "hostname": "ayushs-MacBook-Air.local",
+      "os": "darwin"
+    }
+  ],
+  "scans": [
+    {
+      "hostname": "ayushs-MacBook-Air.local",
+      "timestamp": "2026-04-28T00:45:02+05:30",
+      "packages": [],
+      "cis_checks": [
+        {
+          "name": "SSH Root Login Disabled",
+          "status": "FAIL",
+          "evidence": "PermitRootLogin not set"
+        },
+        {
+          "name": "Firewall Enabled (UFW)",
+          "status": "FAIL",
+          "evidence": "ufw command not found or failed"
+        },
+        {
+          "name": "Auditd Service Running",
+          "status": "FAIL",
+          "evidence": "systemctl not available or auditd not installed"
+        },
+        {
+          "name": "Password Policy (login.defs)",
+          "status": "FAIL",
+          "evidence": "Could not read /etc/login.defs"
+        }
+      ],
+      "risk_score": 0
+    },
+    {
+      "hostname": "ayushs-MacBook-Air.local",
+      "timestamp": "2026-04-28T15:17:07+05:30",
+      "packages": [],
+      "cis_checks": [
+        {
+          "name": "SSH Root Login Disabled",
+          "status": "FAIL",
+          "evidence": "PermitRootLogin not set"
+        },
+        {
+          "name": "Firewall Enabled (UFW)",
+          "status": "FAIL",
+          "evidence": "ufw command not found or failed"
+        },
+        {
+          "name": "Auditd Service Running",
+          "status": "FAIL",
+          "evidence": "systemctl not available or auditd not installed"
+        },
+        {
+          "name": "Password Policy (login.defs)",
+          "status": "FAIL",
+          "evidence": "Could not read /etc/login.defs"
+        },
+        {
+          "name": "Time Synchronization",
+          "status": "FAIL",
+          "evidence": "timedatectl not available"
+        },
+        {
+          "name": "World Writable Files",
+          "status": "FAIL",
+          "evidence": "/Library/Logs/MCXTools.log\n/System/Volumes/Data/Library/Logs/MCXTools.log\n/System/Volumes/Data/private/var/db/spindump/UUIDToBinaryLocations\n/System/Volumes/Data/private/tmp/Centauri/wifi-assert-strings.bin\n/System/Volumes/Data/Users/ayushsharma/Library/Application Support/Docker Desktop/versions.json"
+        },
+        {
+          "name": "AppArmor Enabled",
+          "status": "FAIL",
+          "evidence": "apparmor not installed or systemctl not available"
+        },
+        {
+          "name": "Cramfs Filesystem Disabled",
+          "status": "FAIL",
+          "evidence": "cramfs config not found"
+        },
+        {
+          "name": "Auto Login Disabled",
+          "status": "PASS",
+          "evidence": "GDM not installed"
+        }
+      ],
+      "risk_score": 11
+    }
+  ]
+}

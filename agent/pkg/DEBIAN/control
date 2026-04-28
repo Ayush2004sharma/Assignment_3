@@ -1,0 +1,7 @@
+Package: agent
+Version: 1.0
+Section: base
+Priority: optional
+Architecture: arm64
+Maintainer: Ayush Sharma
+Description: Lightweight Linux Security Agent
